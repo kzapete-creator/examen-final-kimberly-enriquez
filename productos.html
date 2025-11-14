@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Productos</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">MiTienda</div>
+    <div class="links">
+      <a href="index.html">Inicio</a>
+      <a href="categorias.html">Categorías</a>
+      <a href="productos.html" class="active">Productos</a>
+      <a href="creditos.html">Créditos</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="header-row">
+      <h1>Productos</h1>
+      <a href="agregar_producto.html" class="btn primary">Agregar producto</a>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Nombre</th>
+          <th>Precio</th>
+          <th>Categoría</th>
+          <th>Descripción</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tablaProductos"></tbody>
+    </table>
+  </main>
+
+  <script src="js/productos.js"></script>
+</body>
+</html>

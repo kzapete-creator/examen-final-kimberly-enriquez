@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Agregar Categoría</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">MiTienda</div>
+    <div class="links">
+      <a href="index.html">Inicio</a>
+      <a href="categorias.html" class="active">Categorías</a>
+      <a href="productos.html">Productos</a>
+      <a href="creditos.html">Créditos</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>Nueva categoría</h1>
+
+    <form id="formCategoria" class="form-card">
+      <div class="form-group">
+        <label for="nombre">Nombre de la categoría</label>
+        <input type="text" id="nombre" required>
+      </div>
+
+      <div class="form-group">
+        <label for="descripcion">Descripción</label>
+        <textarea id="descripcion" rows="3"></textarea>
+      </div>
+
+      <div class="form-actions">
+        <a href="categorias.html" class="btn">Cancelar</a>
+        <button type="submit" class="btn primary">Guardar</button>
+      </div>
+    </form>
+  </main>
+
+  <script src="js/categorias.js"></script>
+</body>
+</html>

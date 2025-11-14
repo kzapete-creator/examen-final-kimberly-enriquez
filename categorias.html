@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Categorías</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">MiTienda</div>
+    <div class="links">
+      <a href="index.html">Inicio</a>
+      <a href="categorias.html" class="active">Categorías</a>
+      <a href="productos.html">Productos</a>
+      <a href="creditos.html">Créditos</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="header-row">
+      <h1>Categorías</h1>
+      <a href="agregar_categoria.html" class="btn primary">Agregar categoría</a>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Nombre</th>
+          <th>Descripción</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tablaCategorias"></tbody>
+    </table>
+  </main>
+
+  <script src="js/categorias.js"></script>
+</body>
+</html>
